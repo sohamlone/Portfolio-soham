@@ -1,0 +1,19 @@
+SOHAM LONE
+Computer Engineering Student | Aspiring Full Stack Developer
+Pune, Maharashtra, India
+
+EDUCATION
+Engineering Degree - Computer Engineering
+ZEAL College of Engineering & Research, Pune (Current)
+
+SKILLS
+HTML, CSS, JavaScript, PHP, MySQL, C, C++, Java, Python, Git & GitHub
+
+PROJECTS
+Money Management System - Web-based tracker for income and expenses
+  (HTML, CSS, JavaScript, PHP, MySQL)
+Online Quiz System - DBMS project for online quizzes and response records
+  (SQL, Web Technologies)
+
+CERTIFICATES & ACHIEVEMENTS
+(Add here)
